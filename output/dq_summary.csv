@@ -1,0 +1,11 @@
+rule,severity,rows_affected
+R7 leading/trailing whitespace,FIXED,4333
+R5 non-standard education label,FIXED,87
+R5 non-standard self_employed label,FIXED,66
+R4 non-numeric amount format,FIXED,52
+R6 negative residential_assets_value,FLAG,29
+R3 duplicate loan_id,REJECT,64
+R2 cibil_score out of range,REJECT,25
+R1 missing cibil_score,REJECT,15
+R1 missing income_annum,REJECT,13
+R1 missing loan_amount,REJECT,13
